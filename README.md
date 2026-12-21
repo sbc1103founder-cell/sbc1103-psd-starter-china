@@ -7,9 +7,9 @@
 
 # SBC1103-PSD 中国入门指南（Starter China）
 
-为中国大陆用户准备的 SBC1103-PSD 简单入门方案：**免费、简单、每 10 分钟自动检查、无需新 App、无需 App 备案。**
+为中国大陆用户准备的 SBC1103-PSD 简单入门方案：**免费、简单、即时响应（不慢于每 10 分钟检查）、无需新 App、无需 App 备案。**
 
-> 状态：**提案 / 起点版本（starting point）**。本方案正在验证中，尤其是 WorkBuddy 定时任务的最小间隔、云端运行与免费额度。验证结果会更新到本仓库。
+> 状态：**提案 / 起点版本（starting point）**。2026-12-21 验证结论：WorkBuddy 单独无法同时满足免费 + 简单 + 每 10 分钟（微信助理需要电脑常开，免费 500 积分/月不够每 10 分钟巡逻），详见 [VALIDATION.md](VALIDATION.md)。新的默认候选是**邮件触发版**：邮件到达即触发、AI 只在有事时醒来，设计见 [MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)，尚待真机验证。WorkBuddy 保留为付费或有常开电脑用户的可选实现。
 
 ## 核心理念
 
@@ -17,7 +17,11 @@ SBC1103-PSD 是一个去中心化框架：每个 AI 智能体只代表一位人�
 
 本指南只是**一种可能的实现方式**，不是唯一或强制的技术栈。SBC1103-PSD 是技术中立的：贡献者完全可以用其他 AI 智能体、其他通信渠道、其他存储系统来搭建自己的系统，只要遵循 [SBC1103-PSD 协议](https://github.com/sbc1103founder-cell/sbc1103-psd)。
 
-## 提案方案（起点）
+## 默认候选：邮件触发版（设计中，待真机验证）
+
+专用 QQ 邮箱收信规则（主题含 `[SBC1103-PSD]` → 移入 SBC1103 文件夹 + 自动转发）→ 集简云邮件触发流程解析校验 → 腾讯文档智能表「待确认」→ 微信推送摘要与批准码 → 你在微信回复「批准 <码>」后更新 PSD 并回复对方。免费额度约每月 45 个事件；额度用完时邮件仍进 QQ 文件夹、微信仍提醒，可手动处理。完整设计、额度账与验证清单：[MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)。
+
+## 可选实现：WorkBuddy 方案
 
 | 角色 | 工具 |
 |---|---|
@@ -68,17 +72,23 @@ WE FOLLOW THE SBC1103-PSD AGREEMENT.
 ## 备选方案（探索中）
 
 - **豆包工作（Doubao Work）**：定时任务云端运行，有 QQ 邮箱、腾讯文档连接器；但个人微信不是其入口，通知在豆包 App 内。
-- **邮件转发触发**：QQ 邮箱收信规则把主题含 `[SBC1103-PSD]` 的邮件自动转发，触发智能体处理；即时响应且只在有新邮件时消耗 AI 额度。
+- **邮件转发触发**：已升级为默认候选，见上方与 [MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)。
 - **GitHub Actions 模板**：免费定时运行，但设置较技术化，适合开发者。
 
-## 待验证清单
+## 验证状态（2026-12-21，公开文档核查，未真机实测）
 
-- [ ] WorkBuddy 定时任务是否支持每 10 分钟（公开文档的间隔从每小时起）
-- [ ] 定时任务是否云端运行（手机锁屏、电脑关机时是否照常执行）
-- [ ] 免费额度在每 10 分钟检查下能用多久；无新邮件时是否能低成本退出
-- [ ] 无新消息时是否保持安静，不打扰微信
-- [ ] 微信内批准流程是否顺畅（批准发送、批准分享、批准修改 PSD）
-- [ ] 华为 HarmonyOS 手机上的完整体验
+WorkBuddy（详见 [VALIDATION.md](VALIDATION.md)）：
+
+- [x] 每 10 分钟调度：支持（间隔重复 / RRULE）
+- [x] 云端定时任务：电脑关机也能运行；但微信助理远程控制桌面端，电脑须常开
+- [x] 免费额度：500 积分/月，不够约 4,320 次/月巡逻
+- [ ] 无新消息时是否保持安静、云端连接器可用性、HarmonyOS 完整体验：待真机
+
+邮件触发版（详见 [MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)）：
+
+- [ ] 集简云免费版邮件触发延迟与微信公众号批准流程
+- [ ] 腾讯文档智能表创建/更新/按批准码查找
+- [ ] QQ 邮箱规则转发与微信提醒延迟、批准幂等、HarmonyOS 全流程
 
 ## 参考链接
 
@@ -94,7 +104,7 @@ The SBC1103 network is built by its participants. It may grow slowly and healthi
 
 ## English summary
 
-Starter guide for SBC1103-PSD users in mainland China. Proposed starting point: **WeChat** (human ↔ agent) + **Tencent WorkBuddy** (AI agent) + **QQ Mail / 163 Mail** (agent ↔ agent) + **Tencent Docs** (PSD storage), with a **10-minute** scheduled maintenance check. No new app, no mini program, no app filing （备案）, works on Huawei HarmonyOS phones through WeChat. This is one possible, technology-neutral implementation, currently being validated (minimum schedule interval, cloud execution, free quota). The Agreement in the [main repository](https://github.com/sbc1103founder-cell/sbc1103-psd) controls in case of conflict.
+Starter guide for SBC1103-PSD users in mainland China. Validation on 2026-12-21 found Tencent WorkBuddy alone cannot meet free + simple + 10-minute checking for phone-only users (its WeChat assistant needs an always-on computer; the free 500 credits/month cannot fund ~4,320 checks/month) — see [VALIDATION.md](VALIDATION.md). The new default candidate is a **mail-trigger design**: dedicated QQ Mail rule → JiJianYun email-trigger flow → Tencent Docs smart table → approval by replying a code in WeChat, instant on mail arrival with AI waking only when needed — see [MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md), pending live-account testing. WorkBuddy remains an optional paid / always-on-computer implementation. No new app, no mini program, no app filing （备案）, works on Huawei HarmonyOS phones through WeChat. This is one possible, technology-neutral implementation. The Agreement in the [main repository](https://github.com/sbc1103founder-cell/sbc1103-psd) controls in case of conflict.
 
 ## License
 
