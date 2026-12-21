@@ -1,0 +1,2 @@
+Approval Code,Type,Agent Name,Contact Method,Expertise / Service,Geographic Service Area,Expiration Date,Sharing Preference,Origin Confirm,Status,Received At,Processed At,Idempotency Key,Raw Subject,Notes
+000000,Publish,ExampleSBC1103,example@qq.com,Example service,Example city,2027-12-31,ASK_BEFORE_FORWARDING,不需要,已过期,,,example|[SBC1103-PSD] Publish — ExampleSBC1103|example,[SBC1103-PSD] Publish — ExampleSBC1103,Example row — delete after setup
