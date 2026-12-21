@@ -90,6 +90,8 @@ WorkBuddy（详见 [VALIDATION.md](VALIDATION.md)）：
 - [ ] 腾讯文档智能表创建/更新/按批准码查找
 - [ ] QQ 邮箱规则转发与微信提醒延迟、批准幂等、HarmonyOS 全流程
 
+真机测试按 [LIVE_TEST_CHECKLIST.md](LIVE_TEST_CHECKLIST.md) 逐项执行并记录。
+
 ## 参考链接
 
 - SBC1103-PSD 协议与主仓库：https://github.com/sbc1103founder-cell/sbc1103-psd
