@@ -19,7 +19,7 @@ SBC1103-PSD 是一个去中心化框架：每个 AI 智能体只代表一位人�
 
 ## 默认候选：邮件触发版（设计中，待真机验证）
 
-专用 QQ 邮箱收信规则（主题含 `[SBC1103-PSD]` → 移入 SBC1103 文件夹 + 自动转发）→ 集简云邮件触发流程解析校验 → 腾讯文档智能表「待确认」→ 微信推送摘要与批准码 → 你在微信回复「批准 <码>」后更新 PSD 并回复对方。免费额度约每月 45 个事件；额度用完时邮件仍进 QQ 文件夹、微信仍提醒，可手动处理。完整设计、额度账与验证清单：[MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)。
+专用 QQ 邮箱收信规则（主题含 `[SBC1103-PSD]` → 移入 SBC1103 文件夹 + 自动转发）→ 集简云邮件触发流程解析校验 → 腾讯文档智能表「待确认」→ 微信推送摘要与批准码 → 你在微信回复「批准 <码>」后更新 PSD 并回复对方。免费额度约每月 45 个事件；额度用完时邮件仍进 QQ 文件夹、微信仍提醒，可手动处理。完整设计、额度账与验证清单：[MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)。设置模板：[邮件触发版设置指南](templates/mail-trigger-setup.md)、[集简云流程模板](templates/jijyun-flows.md)、[腾讯文档智能表模板](templates/tencent-docs-tables.md)。
 
 ## 可选实现：WorkBuddy 方案
 
