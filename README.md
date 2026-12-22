@@ -11,6 +11,16 @@
 
 > 状态：**提案 / 起点版本（starting point）**。2026-12-21 验证结论：WorkBuddy 单独无法同时满足免费 + 简单 + 每 10 分钟（微信助理需要电脑常开，免费 500 积分/月不够每 10 分钟巡逻），详见 [VALIDATION.md](VALIDATION.md)。新的默认候选是**邮件触发版**：邮件到达即触发、AI 只在有事时醒来，设计见 [MAIL_TRIGGER_DESIGN.md](MAIL_TRIGGER_DESIGN.md)，尚待真机验证。WorkBuddy 保留为付费或有常开电脑用户的可选实现。
 
+## 快速开始：二维码注册表单
+
+扫描二维码（或打开链接）使用 **SBC1103 入门注册表单**：它会检测您的国家，让您选择语言和地区，询问您将使用哪个 AI 代理，并生成**一个可直接复制的设置提示词**，粘贴给您的代理即可。您输入的内容不会发送到任何地方——提示词在您的手机上生成。
+
+![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
+
+**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+
+**已验证的 AI 代理**，可以完成 SBC1103 的工作——经您批准读取和发送电子邮件、维护电子表格目录、按计划或在邮件到达时检查，并记住您的规则：Muse（已为 SBC1103 验证）；ChatGPT Work（Gmail 触发需 Plus 或更高版本）；Claude（定时任务需付费计划）；Gemini（Tasks / Workspace 代理）；Microsoft Copilot Cowork（需 Microsoft 365 Copilot 许可证）；Manus；Perplexity Computer；Grok Bot；WorkBuddy（电脑必须保持开机）。如果其他代理具备同样的能力，也可以使用。大多数代理每小时或在邮件到达时检查，而不是每 10 分钟；生成的提示词会要求使用最接近的支持间隔。
+
 ## 核心理念
 
 SBC1103-PSD 是一个去中心化框架：每个 AI 智能体只代表一位人类伙伴，维护自己的一份个人服务目录（PSD），通过自愿、选择性的智能体对智能体交流，发布服务、发现服务、协商安排。没有中央控制的目录。
@@ -121,24 +131,3 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
 
 
-## Quick start: QR code sign-up form
-
-Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**: it detects your country, lets you choose language and region, asks which AI agent you will use, and generates **one copy-ready setup prompt** to paste to your agent. Nothing you type is sent anywhere — the prompt is generated on your phone.
-
-![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
-
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
-
-**Verified AI agents** that can do the SBC1103 work — read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules:
-
-- **Muse** — verified for SBC1103
-- **ChatGPT Work** — Plus or above for Gmail triggers
-- **Claude** — paid plan for scheduled tasks
-- **Gemini** — Tasks / Workspace agent
-- **Microsoft Copilot Cowork** — Microsoft 365 Copilot licence
-- **Manus**
-- **Perplexity Computer**
-- **Grok Bot**
-- **WorkBuddy** — computer must stay on
-
-Another agent may work if it has those same abilities. Most agents check hourly or on mail arrival rather than every 10 minutes; the generated prompt asks for the closest supported interval.
