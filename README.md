@@ -131,7 +131,7 @@ Starter guide for SBC1103-PSD users in mainland China. Validation on 2026-12-21 
 
 ## License
 
-Documentation in this repository follows the same prepared license terms as the other SBC1103-PSD repositories; see [LICENSE-DOCS](LICENSE-DOCS). The SBC1103-PSD name and logo are governed by [TRADEMARK.md](TRADEMARK.md).
+除非另有说明，源代码和参考实现均根据 [Apache License 2.0](https://github.com/sbc1103founder-cell/sbc1103-psd/blob/main/LICENSE) 许可。SBC1103-PSD 协议、规范、文档和模板均根据 CC BY 4.0 许可（见 [LICENSE-DOCS](LICENSE-DOCS)）。这些许可证不授予使用 SBC1103-PSD 名称或标志的权利，也不授予声称符合 SBC1103-PSD 协议的权利；见 [TRADEMARK.md](TRADEMARK.md)。
 
 ## Optional: the SBC1103 app
 
