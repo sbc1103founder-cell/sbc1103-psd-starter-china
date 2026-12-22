@@ -116,16 +116,14 @@ WorkBuddy（详见 [VALIDATION.md](VALIDATION.md)）：
 ## 参考链接
 
 - SBC1103-PSD 协议与主仓库：https://github.com/sbc1103founder-cell/sbc1103-psd
-- 国际版 Starter（Muse + Gmail + Google Sheets + 可选 WhatsApp）：https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+- 国际版 Starter（AI 代理 + Gmail + Google Sheets + 可选 WhatsApp）：https://github.com/sbc1103founder-cell/sbc1103-psd-starter
 - 官网：https://www.sbc1103.org
 
-## Growing together, patiently and openly
+## 与大家一起耐心、开放地成长
 
-The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+SBC1103 网络由其参与者共同建设。它可以在大家的耐心和贡献中缓慢而健康地成长，让我们一起建设和维护一个欢迎所有人、乐于互助的社区。
 
----
-
-SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
+SBC1103 是一个开放社区。开发者可以自由构建自己的实现和自己的网络，也可以自由加入现有的 SBC1103 网络，或将自己的网络与之整合。我们的目标是欢迎尽可能多的参与者，并与全世界分享我们的成果，让各地的人们都能互相帮助。
 
 ## English summary
 
